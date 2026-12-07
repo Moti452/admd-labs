@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:go_router/go_router.dart';
 
+import '../auth/auth_service.dart';
 import '../models/todo.dart';
 import '../todos/bloc/todo_bloc.dart';
 
@@ -84,6 +86,17 @@ class _TodoScreenState extends State<TodoScreen> {
                 onPressed: state.loading
                     ? null
                     : () => context.read<TodoBloc>().add(LoadTodos()),
+              ),
+              IconButton(
+                tooltip: 'Live',
+                icon: const Icon(Icons.wifi_tethering),
+                onPressed: () => context.go('/live'),
+              ),
+              // fara navigare manuala, redirect-ul duce pe /login
+              IconButton(
+                tooltip: 'Deconectare',
+                icon: const Icon(Icons.logout),
+                onPressed: signOut,
               ),
             ],
           ),

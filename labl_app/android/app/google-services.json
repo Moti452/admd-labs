@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "894962901265",
+    "project_id": "admd-lab",
+    "storage_bucket": "admd-lab.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:894962901265:android:31bf45c1ff4104565aecb0",
+        "android_client_info": {
+          "package_name": "com.example.labl_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "894962901265-7s7m8nmukhau0butg5505hid9gqmm2a5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.labl_app",
+            "certificate_hash": "2ba2e7bb8256f504b8d87f1dd583cd76c35ef0ef"
+          }
+        },
+        {
+          "client_id": "894962901265-l16oqf6vv8nadotijr71ehr95v1lfesv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBSAE3hopWdAXkS-MZOiuYuvCA_m9kmrvE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "894962901265-l16oqf6vv8nadotijr71ehr95v1lfesv.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "894962901265-ffdgv8heec1fm2trj2806kihsfgm7vvf.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.lablApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
